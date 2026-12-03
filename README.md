@@ -28,7 +28,7 @@ billing system/
 ├── backend/
 │   ├── prisma/
 │   │   ├── schema.prisma      # every table + enums             
-│   │   ├── migrations/        # SQL migrations
+│   │   ├── migrations/        # SQL migrations          
 │   │   ├── seed.js            # roles, admin user, silver rate, categories
 │   │   └── demo-products.js   # optional demo product data
 │   ├── src/

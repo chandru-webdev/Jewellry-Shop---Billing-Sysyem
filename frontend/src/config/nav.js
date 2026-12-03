@@ -15,7 +15,7 @@ import {
   Landmark,
   BookOpen,
   BarChart3,
-  FileBarChart,
+  FileBarChart,  
   FileText,
   TrendingUp,
   PieChart,
